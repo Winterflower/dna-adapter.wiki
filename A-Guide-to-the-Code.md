@@ -14,7 +14,19 @@ Let's explore the preprocess module function by function. You will need the foll
 * knowledge of how to run Python scripts and how to work in the interactive Python shell
 
 ### generate_kmers
-Arguments: k, the length of the kmer
 Purpose: Generates a list of all possible words of length k from the DNA nucleotide alphabet
+Arguments: k, the length of the kmer
+Usage example:
 
+```python
+import preprocess as pr
 
+#generate all possible DNA 2-mers
+print pr.generate_kmers(2)
+
+['AA', 'AC', 'AG', 'AT', 'CA', 'CC', 'CG', 'CT', 'GA', 'GC', 'GG', 'GT', 'TA', 'TC', 'TG', 'TT']
+
+```
+
+### revcomp(seq)
+Arguments:
