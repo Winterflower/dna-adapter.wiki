@@ -32,6 +32,7 @@ print pr.generate_kmers(2)
 ### revcomp(seq)
 Purpose: Generate the reverse complement of a DNA sequence in the 5' to 3' direction
 Arguments: The DNA sequence as a string
+
 Returns: The reverse complement DNA sequence as a string
 
 Usage example:
