@@ -24,9 +24,19 @@ import preprocess as pr
 #generate all possible DNA 2-mers
 print pr.generate_kmers(2)
 
-['AA', 'AC', 'AG', 'AT', 'CA', 'CC', 'CG', 'CT', 'GA', 'GC', 'GG', 'GT', 'TA', 'TC', 'TG', 'TT']
+['AA', 'AC', 'AG', 'AT', 'CA', 'CC', 'CG', 'CT', 'GA',
+ 'GC', 'GG', 'GT', 'TA', 'TC', 'TG', 'TT']
 
 ```
 
 ### revcomp(seq)
-Arguments:
+Purpose: Generate the reverse complement of a DNA sequence in the 5' to 3' direction
+Arguments: The DNA sequence as a string
+Returns: The reverse complement DNA sequence as a string
+
+Usage example:
+
+```python
+pr.revcomp('AAAT')
+'ATTT'
+```
